@@ -142,7 +142,7 @@ LanCast/
 **方式 B：从源码构建**
 
 ```powershell
-git clone <本仓库地址>
+git clone https://github.com/FanWang1007/LanCast.git
 cd LanCast
 
 # 1) 首次构建必须先准备工具链（约 400MB，只做一次）
