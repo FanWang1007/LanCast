@@ -1,0 +1,142 @@
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: #0b0f16;
+  color: #e6edf5;
+  font: 14px/1.6 -apple-system, "Segoe UI", "Microsoft YaHei", sans-serif;
+}
+
+header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 14px 20px;
+  border-bottom: 1px solid #1c2634;
+}
+
+.brand {
+  font-size: 12px;
+  letter-spacing: .28em;
+  color: #7da0c8;
+}
+
+.dev {
+  flex: 1;
+  font-size: 13px;
+  color: #9fb0c4;
+}
+
+.dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #3a4655;
+  transition: background .2s;
+}
+
+.dot.on { background: #4c8df6; }
+
+main {
+  max-width: 620px;
+  margin: 28px auto;
+  padding: 0 20px;
+}
+
+.card {
+  background: #121a25;
+  border: 1px solid #1f2b3a;
+  border-radius: 12px;
+  padding: 20px 22px;
+  margin-bottom: 18px;
+}
+
+h2 {
+  margin: 0 0 4px;
+  font-size: 15px;
+  font-weight: 500;
+}
+
+.hint {
+  margin: 0 0 14px;
+  font-size: 13px;
+  color: #8a9bb0;
+}
+
+.row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 10px 0;
+}
+
+.row.between { justify-content: space-between; }
+
+button {
+  background: transparent;
+  color: #dce7f3;
+  border: 1px solid #2b3a4d;
+  border-radius: 8px;
+  padding: 8px 16px;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+button:hover { border-color: #3f5470; }
+
+button.primary {
+  background: #1d3d6b;
+  border-color: #2f5c96;
+  color: #dbe9ff;
+}
+
+button.danger {
+  background: #3a1d1d;
+  border-color: #6b3030;
+  color: #ffd9d9;
+}
+
+input.pin {
+  flex: 1;
+  background: #0d131c;
+  border: 1px solid #2b3a4d;
+  border-radius: 8px;
+  color: #e6edf5;
+  padding: 10px 14px;
+  font: 500 20px/1.2 ui-monospace, monospace;
+  letter-spacing: .3em;
+}
+
+input[type="range"] { flex: 1; }
+
+select {
+  background: #0d131c;
+  color: #dce7f3;
+  border: 1px solid #2b3a4d;
+  border-radius: 8px;
+  padding: 8px 10px;
+  font-size: 13px;
+}
+
+.num { font-variant-numeric: tabular-nums; color: #8a9bb0; min-width: 2.5em; }
+
+video {
+  width: 100%;
+  margin-top: 12px;
+  border-radius: 8px;
+  background: #05080c;
+  max-height: 220px;
+  object-fit: contain;
+}
+
+.stats {
+  font: 12px/1.5 ui-monospace, monospace;
+  color: #6f8299;
+  margin: 8px 0 0;
+  white-space: pre-line;   /* 接收端/编码端两行统计要各自换行 */
+}
+
+.msg { margin: 8px 0 0; font-size: 13px; min-height: 1.2em; }
+.err { color: #ff8b8b; }
+
+.hidden { display: none !important; }

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">LanCast</string>
+    <string name="pair_hint">在电脑浏览器打开下面地址，输入配对码</string>
+    <string name="idle">等待连接</string>
+    <string name="streaming">正在投射</string>
+</resources>

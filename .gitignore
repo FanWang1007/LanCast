@@ -1,0 +1,49 @@
+# ---------- 构建产物 ----------
+build/
+app/build/
+*.apk
+*.aab
+*.ap_
+dist/
+captures/
+.externalNativeBuild/
+.cxx/
+
+# ---------- Gradle ----------
+.gradle/
+gradle-app.setting
+.gradletasknamecache
+
+# ---------- 本地工具链（JDK / Android SDK / Gradle 发行版，合计 1.8GB，绝不入库） ----------
+.toolchain/
+
+# ---------- 本机路径配置（含本机 sdk.dir，因机器而异） ----------
+local.properties
+
+# ---------- 私钥与证书材料 ----------
+# 自签证书由 tools/gen-cert.ps1 生成（SAN 里写死投影仪 IP，换 IP 必须重生成），
+# 属于私钥材料，不入库；首次构建前请先执行该脚本。
+app/src/main/res/raw/*.p12
+*.p12
+*.jks
+*.keystore
+*.pem
+*.key
+
+# ---------- IDE / 编辑器 ----------
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ---------- 运行时日志与临时文件 ----------
+*.log
+*.tmp
+tmp/
+.tmp/
+__pycache__/
+*.pyc

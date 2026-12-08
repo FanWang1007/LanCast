@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.LanCast" parent="android:Theme.Material.NoActionBar.Fullscreen">
+        <item name="android:windowBackground">@android:color/black</item>
+        <!-- 保活不放主题里：android 没有 windowKeepScreenOn 这个主题属性，
+             真正的做法是 MainActivity 加 FLAG_KEEP_SCREEN_ON + 前台服务持有 WifiLock。 -->
+    </style>
+</resources>

@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LanCast 控制台</title>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+
+<header>
+  <div class="brand">LANCAST</div>
+  <div class="dev" id="dev">读取设备信息…</div>
+  <div class="dot" id="dot"></div>
+</header>
+
+<main>
+
+  <section id="pairPanel" class="card">
+    <h2>配对投影仪</h2>
+    <p class="hint">输入投影仪画面上显示的 6 位配对码</p>
+    <div class="row">
+      <input id="pin" class="pin" inputmode="numeric" maxlength="6"
+             placeholder="000000" autocomplete="one-time-code">
+      <button id="btnPair" class="primary">连接</button>
+    </div>
+    <p class="msg err" id="pairErr"></p>
+  </section>
+
+  <section id="castPanel" class="card hidden">
+    <div class="row between">
+      <div>
+        <h2>画面投射</h2>
+        <p class="hint" id="connState">未连接</p>
+      </div>
+      <select id="quality">
+        <option value="1080p30" selected>1080p30 · 10 Mbps</option>
+        <option value="1080p60">1080p60 · 16 Mbps</option>
+        <option value="720p30">720p30 · 5 Mbps</option>
+      </select>
+    </div>
+
+    <div class="row">
+      <button id="btnStart" class="primary">开始投射</button>
+      <button id="btnStop" class="danger hidden">停止投射</button>
+    </div>
+
+    <div class="row">
+      <button id="btnMute">静音</button>
+      <input id="vol" type="range" min="0" max="100" value="70">
+      <span id="volVal" class="num">70</span>
+    </div>
+
+    <video id="preview" muted playsinline></video>
+    <p class="stats" id="stats">—</p>
+    <p class="msg err" id="castErr"></p>
+  </section>
+
+</main>
+
+<script src="/app.js"></script>
+</body>
+</html>
