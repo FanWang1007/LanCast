@@ -137,7 +137,7 @@ LanCast/
 
 **方式 A：直接使用发布包**
 
-从 [Releases](../../releases) 下载 `LanCast-Receiver-<版本>.apk`，拷到 FAT32 格式的 U 盘，插到接收端设备安装即可。
+从 [Releases](https://github.com/FanWang1007/LanCast/releases) 下载 `LanCast-Receiver-<版本>.apk`，拷到 FAT32 格式的 U 盘，插到接收端设备安装即可。
 
 **方式 B：从源码构建**
 
@@ -329,7 +329,7 @@ powershell -ExecutionPolicy Bypass -File tools\build-apk.ps1 -Ip <新IP> -SkipCe
 ```
 MIT License
 
-Copyright (c) 2026 LanCast contributors
+Copyright (c) 2026 FanWang1007
 
 Permission is hereby granted, free of charge, ...
 ```
